@@ -8,8 +8,8 @@ export const SLIDE_DATA = [
   { name: "Perpustakaan", img: "/img/perpus.webp", link: "https://perpustakaan.nue.dom.my.id/", category: "Library System", tags: ["Fullstack", "Database", "UI/UX"] },
   { name: "Cafe Landing Page", img: "/img/landing.webp", link: "https://rikorizky.github.io/mycafe.github.io/", category: "Restaurant & Cafe", tags: ["HTML5", "CSS3", "JavaScript"] },
   { name: "Aplikasi Pembelian", img: "/img/tokoreact.webp", link: "https://penjualan-barang-sable.vercel.app/", category: "E-Commerce App", tags: ["React", "State Mgmt", "CSS Grid"] },
-  { name: "Happy Birthday", img: "/img/ultah.webp", link: "https://rikorizky.github.io/dibuka.github.oi/", category: "Interactive Web", tags: ["Interactive", "CSS Animation"] },
-  { name: "Happy Birthday pt2", img: "/img/ultah2.webp", link: "https://rikorizky.github.io/hbd.github.io/", category: "Special Showcase", tags: ["Audio API", "Canvas", "JS"] },
+  { name: "Happy Birthday v1", img: "/img/ultah.webp", link: "https://rikorizky.github.io/HBDv1/", category: "Interactive Web", tags: ["Interactive", "CSS Animation"] },
+  { name: "Happy Birthday v2", img: "/img/ultah2.webp", link: "https://rikorizky.github.io/HBDv2/", category: "Special Showcase", tags: ["Audio API", "Canvas", "JS"] },
   { name: "SISTA BIJAK", img: "/img/sistabijak.webp", link: "https://sista-bijak.nue.dom.my.id", category: "Management System", tags: ["Laravel", "Bootstrap", "MySQL"] },
   { name: "Todo List", img: "/img/todolist.webp", link: "https://todo-list.osk.dom.my.id", category: "Data Management", tags: ["Laravel", "Tailwind", "MySQL"] },
   { name: "Trading", img: "/img/trading.webp", link: "https://trading2026-n3jr61ob9-rikorizkys-projects.vercel.app", category: "E-learning", tags: ["React", "Tailwind", "Supabase"] }
